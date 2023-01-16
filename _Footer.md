@@ -1,0 +1,2 @@
+![cc](https://user-images.githubusercontent.com/114912677/212599315-4d50728f-08dc-4751-9b50-dac2108c35e6.png) <br>
+This work is licensed under a [Creative Commons Attribution 4.0 International License](http://creativecommons.org/licenses/by/4.0/).
