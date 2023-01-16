@@ -5,3 +5,4 @@ I am a 4th-year undergraduate student at UofT doing a computer science major and
 email: [samantha.pang@mail.utoronto.ca](mailto:samantha.pang@mail.utoronto.ca)
 
 # Journal
+[[1.1 Account Set up]]
