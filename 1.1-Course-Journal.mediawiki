@@ -1,8 +1,0 @@
-<div class="b1">
-Sample Journal
-</div>
-{{Vspace}}
-
-__TOC__
-
-{{Vspace}}
