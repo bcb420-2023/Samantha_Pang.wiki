@@ -7,3 +7,5 @@ email: [samantha.pang@mail.utoronto.ca](mailto:samantha.pang@mail.utoronto.ca)
 # Journal
 [[1.1 Account Set up]] <br>
 [[1.2 Create my own Docker image]]
+
+# Insights
