@@ -5,7 +5,11 @@ I am a 4th-year undergraduate student at UofT doing a computer science major and
 email: [samantha.pang@mail.utoronto.ca](mailto:samantha.pang@mail.utoronto.ca)
 
 # Journal
+
+### 1. Course Preparation  
 [[1.1 Account Set up]] <br>
-[[1.2 Create my own Docker image]]
+[[1.2 Create my own Docker image]] <br>
+[[1.3 R Basics Quiz Prep]]
+
 
 # Insights
