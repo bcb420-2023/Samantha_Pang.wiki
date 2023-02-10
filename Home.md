@@ -11,5 +11,8 @@ email: [samantha.pang@mail.utoronto.ca](mailto:samantha.pang@mail.utoronto.ca)
 [[1.2 Create my own Docker image]] <br>
 [[1.3 R Basics Quiz Prep]]
 
+### 2. Assignment 1
+[[2.1 Assignment 1 Prep]]  
+
 
 # Insights
