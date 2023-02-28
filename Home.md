@@ -13,6 +13,10 @@ email: [samantha.pang@mail.utoronto.ca](mailto:samantha.pang@mail.utoronto.ca)
 
 ### 2. Assignment 1
 [[2.1 Assignment 1 Prep]]  
+[[2.2 Assignment 1: Data Cleaning and Normalization]]
+
+### 3. Homework 
+
 
 
 # Insights
