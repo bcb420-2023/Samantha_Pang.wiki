@@ -18,5 +18,8 @@ email: [samantha.pang@mail.utoronto.ca](mailto:samantha.pang@mail.utoronto.ca)
 ### 3. Homework 
 [[3.1 Annotation sources]]
 
+### 4. Assignment 3
+[[Assignment 3 Process]]
+
 
 # Insights
