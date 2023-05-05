@@ -18,8 +18,12 @@ email: [samantha.pang@mail.utoronto.ca](mailto:samantha.pang@mail.utoronto.ca)
 ### 3. Homework 
 [[3.1 Annotation sources]]
 
+[[Homework assignment (Journal entry) G:Profiler]]
+
+[[Homework assignment (Journal entry) GSEA]]
+
 ### 4. Assignment 3
 [[Assignment 3 Process]]
 
-
 # Insights
+[[Insights: Assessing the Learning of R]]
