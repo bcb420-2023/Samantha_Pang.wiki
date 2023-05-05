@@ -7,6 +7,7 @@
 # Objective 
 
 ### Objective:
+Use this list of genes:[genelist.txtLinks to an external site.](https://github.com/bcb420-2020/Student_Wiki/blob/master/genelist.txt) as your query set and run a [g:profilerLinks to an external site.](https://biit.cs.ut.ee/gprofiler/gost) enrichment analysis with the following parameters:
 
 
 ### Duration
@@ -16,9 +17,6 @@ Actual Time:  1.5 hr
 # Procedure
 * Obtained a list of genes from a website and pasted it into a gene analysis tool.
 * Selected specific parameters for the analysis and did not choose an option that included predicted annotations.
-* Chose the Ensembl ID with the most gene ontology (GO) annotations.
-* For genes without GO annotations, selected the top option manually.
-* Checked the Detailed Results tab to answer a question and clicked on arrows to view additional columns.
 * Adjusted the term size slider to between 5 and 200 to filter the results.
 
 # Results
