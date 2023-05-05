@@ -18,9 +18,9 @@ email: [samantha.pang@mail.utoronto.ca](mailto:samantha.pang@mail.utoronto.ca)
 ### 3. Homework 
 [[3.1 Annotation sources]]
 
-[[Homework assignment (Journal entry) G:Profiler]]
+[G:Profiler](https://github.com/bcb420-2023/Samantha_Pang/wiki/Homework-assignment-(Journal-entry)---G:Profiler)
 
-[[Homework assignment (Journal entry) GSEA]]
+[GSEA](https://github.com/bcb420-2023/Samantha_Pang/wiki/Homework-assignment-(Journal-entry)---GSEA)
 
 ### 4. Assignment 3
 [[Assignment 3 Process]]
